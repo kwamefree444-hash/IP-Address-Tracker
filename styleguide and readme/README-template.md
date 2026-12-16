@@ -16,7 +16,7 @@ This is a solution to the [IP address tracker challenge on Frontend Mentor](http
 - [Author](#author)
 - [Acknowledgments](#acknowledgments)
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
+
 
 ## Overview
 
@@ -47,6 +47,9 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 - Live Site URL: [Add live site URL here](https://your-live-site-url.com)
 
 ## My process
+
+I listed out all of the HTML, CSS, and Javascript concepts needed in order to satisfy the requirements of this project. Then I looked for a workflow to help understand how to actually start on the project.
+
 
 ### Built with
 
