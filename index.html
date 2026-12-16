@@ -17,10 +17,10 @@
 
   <header class="bg-[url('../images/pattern-bg-desktop.png')] w-full h-[280px] flex flex-col items-center gap-6">
     <h1 class="text-[26px] md:text-[32px] font-medium text-white mt-10">IP Address Tracker</h1>
-    <form class="w-full max-w-[555px] h-[58px] flex rounded-2xl overflow-hidden shadow-lg">
-      <input type="text" placeholder="Search for any IP address or domain"
+    <form id="SEARCH-BAR" class="w-full max-w-[555px] h-[58px] flex rounded-2xl overflow-hidden shadow-lg">
+      <input id="IP-ADDRESS" type="text" placeholder="Search for any IP address or domain"
         class="w-full h-full px-6 bg-white text-[18px] font-normal text-[#2B2B2B] placeholder:text-[#969696] focus:outline-none cursor-pointer">
-      <button type="submit" aria-label="Search IP address"
+      <button id="SUBMIT-BUTTON" type="submit" aria-label="Search IP address"
         class="w-[58px] h-full shrink-0 bg-black hover:bg-[#3F3F3F] flex items-center justify-center transition-colors cursor-pointer">
         <img src="./images/icon-arrow.svg" alt="">
       </button>
@@ -32,26 +32,26 @@
     
     <div class="flex flex-col gap-5 md:border-r md:border-[hsl(0,0%,59%)]/30"> 
       <p class="text-[hsl(0,0%,59%)] • text-[10px] md:text-[12px] font-bold uppercase tracking-[1.75px]">IP Address</p>
-      <p class="text-[hsl(0,0%,17%)] text-[20px] md:text-[26px] font-medium leading-tight">Hey</p>
+      <p id="IPADDRESS-RESULT" class="text-[hsl(0,0%,17%)] text-[20px] md:text-[26px] font-medium leading-tight">Hey</p>
     </div>
 
     <div class="flex flex-col gap-5 md:border-r md:border-[hsl(0,0%,59%)]/30">
       <p class="text-[hsl(0,0%,59%)] • text-[10px] md:text-[12px] font-bold uppercase tracking-[1.75px]">Location</p>
-      <p class="text-[hsl(0,0%,17%)] text-[20px] md:text-[26px] font-medium leading-tight">Hey</p>
+      <p id="LOCATION-RESULT" class="text-[hsl(0,0%,17%)] text-[20px] md:text-[26px] font-medium leading-tight">Hey</p>
     </div>
 
     
 
     <div class="flex flex-col gap-5 md:border-r md:border-[hsl(0,0%,59%)]/30">
       <p class="text-[hsl(0,0%,59%)] • text-[10px] md:text-[12px] font-bold uppercase tracking-[1.75px]">Time Zone</p>
-      <p class="text-[hsl(0,0%,17%)] text-[20px] md:text-[26px] font-medium leading-tight">Hey</p>
+      <p id="TIMEZONE-RESULT" class="text-[hsl(0,0%,17%)] text-[20px] md:text-[26px] font-medium leading-tight">Hey</p>
     </div>
 
     
 
     <div class="flex flex-col gap-5 md:border-r md:border-[hsl(0,0%,59%)]/30">
       <p class="text-[hsl(0,0%,59%)] • text-[10px] md:text-[12px] font-bold uppercase tracking-[1.75px]">ISP</p>
-      <p class="text-[hsl(0,0%,17%)] text-[20px] md:text-[26px] font-medium leading-tight">Hey</p>
+      <p id="ISP-RESULT" class="text-[hsl(0,0%,17%)] text-[20px] md:text-[26px] font-medium leading-tight">Hey</p>
     </div>
   </section>
 
