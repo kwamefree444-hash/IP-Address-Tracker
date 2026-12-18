@@ -6,7 +6,6 @@ This is a solution to the [IP address tracker challenge on Frontend Mentor](http
 
 - [Overview](#overview)
   - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
   - [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
@@ -14,8 +13,6 @@ This is a solution to the [IP address tracker challenge on Frontend Mentor](http
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
-
 
 
 ## Overview
@@ -29,88 +26,46 @@ Users should be able to:
 - See their own IP address on the map on the initial page load
 - Search for any IP addresses or domains and see the key information and location
 
-### Screenshot
-
-![](./screenshot.jpg)
-
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
 
 ### Links
-
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [http://127.0.0.1:5500]
 
 ## My process
 
-I listed out all of the HTML, CSS, and Javascript concepts needed in order to satisfy the requirements of this project. Then I looked for a workflow to help understand how to actually start on the project.
+After listing the HTML, CSS, and JavaScript concepts needed to satisfy the project's requirements, I researched different workflows to better understand how to approach the development process. I wanted to establish a clear starting point rather than immediately jumping into writing code.
 
+Once I understood the general process, I broke the project down into smaller, manageable tasks and organized my files according to their respective responsibilities. I focused on building the HTML structure first, followed by implementing the CSS to establish the layout and visual design. Afterward, I incorporated JavaScript to introduce the required functionality and interactivity.
+
+Throughout development, I relied on independent research, official documentation, and problem-solving to work through unfamiliar concepts and troubleshoot errors. Rather than simply looking for solutions, I made an effort to understand why certain approaches worked and how different pieces of code interacted with one another.
+
+Once I completed the implementation, I tested the project, reviewed my code, made necessary adjustments, and ensured everything met the original requirements before preparing it for submission.
 
 ### Built with
 
 - Semantic HTML5 markup
-- CSS custom properties
+- Tailwind CSS
 - Flexbox
 - CSS Grid
-- Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
 
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+I gained more practical experience with asynchronous JavaScript, HTTP requests, JSON, response handling, and error handling. I learned how applications communicate with external APIs, retrieve and process data, and manage unsuccessful requests. Through hands-on practice, I developed a better understanding of how these concepts work together to make applications more dynamic and responsive. While I am still building my confidence with these topics, this project gave me valuable experience applying concepts that I felt uncomfortable (and still feel uncomfortable with.)
 
-To see how you can add code snippets, see below:
-
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
-```css
-.proud-of-this-css {
-  color: papayawhip;
-}
-```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
-```
-
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
-
-**Note: Delete this note and the content within this section and replace with your own learnings.**
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+Moving forward, I want to continue strengthening my understanding of JavaScript, particularly when working with APIs and the Document Object Model (DOM). Although I understand their fundamental concepts, I'm still somewhat uncomfortable applying them independently, especially when it comes to manipulating DOM elements, handling events, and understanding how to retrieve, process, and integrate data from external APIs.
 
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+In future projects, I want to dedicate more time to practicing these concepts through hands-on exercises and practical applications. I also want to become more comfortable reading documentation, troubleshooting errors, and understanding how different JavaScript components interact with one another. My goal is to develop greater confidence and independence when implementing these techniques so I can approach more complex projects without relying as heavily on external guidance.
+
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
-
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+- [https://www.freecodecamp.org/news/javascript-fetch-api-for-beginners/] - This resource helped me better understand how to use the Fetch API to retrieve and handle data from external sources. I particularly liked the step-by-step approach and practical code examples, which I plan to incorporate into my workflow for future projects.
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
+- Website - [Kwame Freeman]- http://127.0.0.1:5500
 
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
-
-## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
