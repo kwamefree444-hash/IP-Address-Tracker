@@ -1,6 +1,3 @@
-
-
-
 // Variables for THE DOM to manipulate.
 
 const searchbar = document.getElementById("SEARCH-BAR");
@@ -22,3 +19,9 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
 }).addTo(map);
+
+// Geolocation API
+
+const API_KEY = "at_iDE5qUJSqatxurnMkhwlIhLtsbWuR";
+const API_URL = "https://geo.ipify.org/api/v2/country,city";
+
