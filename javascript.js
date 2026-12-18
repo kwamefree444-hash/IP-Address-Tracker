@@ -43,7 +43,11 @@ function render(data) {
 
     const coords = [location.lat, location.lng];
     map.setView(coords, 13);
-    L.marker(coords).addTo(map);
+    if (marker) {
+        marker.setLatLng(coords); // move the existing pin
+    } else {
+        marker = L.marker(coords).addTo(map); // first time: create it
+    }
 }
 
 // Fetches location data for an IP address (or the user's own IP if none is given) and logs it.
