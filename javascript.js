@@ -54,17 +54,24 @@ function render(data) {
 // Fetches location data for an IP address (or the user's own IP if none is given) and logs it.
 
 async function lookup(query = "") {
+    errorMessage.textContent = ""; // clear any old error
+
     const params = new URLSearchParams({ apiKey: API_KEY });
     if (query) {
         const looksLikeIp = /^(\d{1,3}\.){3}\d{1,3}$/.test(query) || query.includes(":");
         params.set(looksLikeIp ? "ipAddress" : "domain", query);
     }
 
-    const res = await fetch(`${API_URL}?${params}`);
-    const data = await res.json();
-    render(data);
+    try {
+        const res = await fetch(`${API_URL}?${params}`);
+        if (!res.ok) throw new Error(`Request failed (${res.status})`); // fetch doesn't throw on 4xx/5xx
+        const data = await res.json();
+        render(data);
+    } catch (err) {
+        errorMessage.textContent = "Couldn't find that address. Check it and try again.";
+        console.error(err);
+    }
 }
-
 lookup();
 
 // Handle searches: look up whatever the user typed
