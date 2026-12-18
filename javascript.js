@@ -25,3 +25,21 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
 const API_KEY = "at_iDE5qUJSqatxurnMkhwlIhLtsbWuR";
 const API_URL = "https://geo.ipify.org/api/v2/country,city";
 
+// Takes the API response and updates the page: fills in the IP, location,
+// timezone and ISP cards, then moves the map to the returned coordinates
+// and drops a marker there.
+
+function render(data) {
+    const { ip, location, isp } = data;
+
+    ipaddressresult.textContent = ip;
+    locationresult.textContent = [location.city, location.region, location.postalCode]
+        .filter(Boolean)
+        .join(", ");
+    timezoneresult.textContent = `UTC ${location.timezone}`;
+    ispresult.textContent = isp;
+
+    const coords = [location.lat, location.lng];
+    map.setView(coords, 13);
+    L.marker(coords).addTo(map);
+}
