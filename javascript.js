@@ -1,3 +1,6 @@
+
+
+
 // Variables for THE DOM to manipulate.
 
 const searchbar = document.getElementById("SEARCH-BAR");
