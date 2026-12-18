@@ -43,3 +43,16 @@ function render(data) {
     map.setView(coords, 13);
     L.marker(coords).addTo(map);
 }
+
+// Fetches location data for an IP address (or the user's own IP if none is given) and logs it.
+
+async function lookup(query = "") {
+    const params = new URLSearchParams({ apiKey: API_KEY });
+    if (query) params.set("ipAddress", query);
+
+    const res = await fetch(`${API_URL}?${params}`);
+    const data = await res.json();
+    render(data);
+}
+
+lookup();
