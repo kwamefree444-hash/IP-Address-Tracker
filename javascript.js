@@ -29,6 +29,8 @@ const API_URL = "https://geo.ipify.org/api/v2/country,city";
 // timezone and ISP cards, then moves the map to the returned coordinates
 // and drops a marker there.
 
+let marker = null; // holds the single map pin
+
 function render(data) {
     const { ip, location, isp } = data;
 
