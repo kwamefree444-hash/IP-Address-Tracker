@@ -54,7 +54,10 @@ function render(data) {
 
 async function lookup(query = "") {
     const params = new URLSearchParams({ apiKey: API_KEY });
-    if (query) params.set("ipAddress", query);
+    if (query) {
+        const looksLikeIp = /^(\d{1,3}\.){3}\d{1,3}$/.test(query) || query.includes(":");
+        params.set(looksLikeIp ? "ipAddress" : "domain", query);
+    }
 
     const res = await fetch(`${API_URL}?${params}`);
     const data = await res.json();
