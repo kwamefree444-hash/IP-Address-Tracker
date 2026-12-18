@@ -3,6 +3,7 @@
 const searchbar = document.getElementById("SEARCH-BAR");
 const ipaddress = document.getElementById("IP-ADDRESS");
 const submitbutton = document.getElementById("SUBMIT-BUTTON");
+const errorMessage = document.getElementById("ERROR-MESSAGE");
 
 
 const ipaddressresult = document.getElementById("IPADDRESS-RESULT");
