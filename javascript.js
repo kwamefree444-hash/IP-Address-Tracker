@@ -62,3 +62,11 @@ async function lookup(query = "") {
 }
 
 lookup();
+
+// Handle searches: look up whatever the user typed
+searchbar.addEventListener("submit", (event) => {
+    event.preventDefault(); // stop the browser from reloading the page
+    const query = ipaddress.value.trim();
+    if (!query) return; // ignore an empty search
+    lookup(query);
+});
